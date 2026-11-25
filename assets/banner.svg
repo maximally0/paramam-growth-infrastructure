@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Paramam Growth Infrastructure">
+  <defs>
+    <pattern id="halftone" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="3.5" fill="#1B4BFF"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B0B0C" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#0B0B0C" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0B0B0C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeY" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0B0C" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#0B0B0C" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0B0B0C" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" fill="#0B0B0C"/>
+  <rect x="640" y="0" width="640" height="320" fill="url(#halftone)" opacity="0.85"/>
+  <rect x="600" y="0" width="680" height="320" fill="url(#fade)"/>
+  <rect x="0" y="286" width="1280" height="320" fill="url(#fadeY)"/>
+
+  <rect x="72" y="74" width="46" height="4" fill="#1B4BFF"/>
+
+  <text x="72" y="140" fill="#F4F2ED" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="7">PARAMAM</text>
+  <text x="72" y="206" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1">Growth Infrastructure</text>
+  <text x="72" y="248" fill="#9A9A9A" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="0.4">The master directory of modern growth infrastructure.</text>
+
+  <text x="1208" y="290" fill="#6E6E6E" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" letter-spacing="1.5">PARAMAM.WORKS</text>
+</svg>

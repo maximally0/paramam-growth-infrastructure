@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Paramam Growth Infrastructure — the master directory of modern growth infrastructure">
+  <defs>
+    <pattern id="halftone" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="4" fill="#1B4BFF"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B0B0C" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#0B0B0C" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0B0B0C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeY" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="40%" stop-color="#0B0B0C" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0B0B0C" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="#0B0B0C"/>
+  <rect x="700" y="0" width="580" height="640" fill="url(#halftone)"/>
+  <rect x="620" y="0" width="660" height="640" fill="url(#fade)"/>
+  <rect x="0" y="470" width="1280" height="170" fill="url(#fadeY)"/>
+
+  <rect x="88" y="150" width="64" height="5" fill="#1B4BFF"/>
+
+  <text x="88" y="242" fill="#F4F2ED" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="9">PARAMAM</text>
+  <text x="88" y="336" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-2">Growth</text>
+  <text x="88" y="420" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-2">Infrastructure</text>
+  <text x="88" y="486" fill="#A6A6A6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24">A master directory of the tools, repos and playbooks</text>
+  <text x="88" y="520" fill="#A6A6A6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24">powering modern growth teams.</text>
+
+  <text x="1192" y="580" fill="#6E6E6E" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" text-anchor="end" letter-spacing="2">PARAMAM.WORKS</text>
+</svg>
