@@ -6,9 +6,9 @@
 
 **The master directory of modern growth infrastructure.** Built by [Paramam](https://paramam.works).
 
-![Resources](https://img.shields.io/badge/resources-157-1B4BFF?style=flat-square) ![Categories](https://img.shields.io/badge/categories-8-0B0B0C?style=flat-square) ![Verified](https://img.shields.io/badge/verified-2026--11--25-0B0B0C?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6E6E6E?style=flat-square) ![PRs](https://img.shields.io/badge/PRs-welcome-1B4BFF?style=flat-square)
+![Resources](https://img.shields.io/badge/resources-158-1B4BFF?style=flat-square) ![Categories](https://img.shields.io/badge/categories-8-0B0B0C?style=flat-square) ![Verified](https://img.shields.io/badge/verified-2026--11--25-0B0B0C?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6E6E6E?style=flat-square) ![PRs](https://img.shields.io/badge/PRs-welcome-1B4BFF?style=flat-square)
 
-157 resources across 8 categories: curated directories, open source tools, agent skills, MCP servers, APIs and written playbooks. One line each. Nothing is here because it was popular; it is here because it is the thing you would actually open when the work lands on your desk.
+158 resources across 8 categories: curated directories, open source tools, agent skills, MCP servers, APIs and written playbooks. One line each. Nothing is here because it was popular; it is here because it is the thing you would actually open when the work lands on your desk.
 
 Open source where possible, free where not, and chosen for a team that has to ship rather than study. Every link was checked against the GitHub API on 25 November 2026, including whether the project is still being pushed to.
 
@@ -18,7 +18,7 @@ Open source where possible, free where not, and chosen for a team that has to sh
 |---|---|---|
 | 01 | [Brand & Creative](#brand--creative) | 19 |
 | 02 | [Websites & Digital Products](#websites--digital-products) | 18 |
-| 03 | [Launch & Growth](#launch--growth) | 18 |
+| 03 | [Launch & Growth](#launch--growth) | 19 |
 | 04 | [Content & Distribution](#content--distribution) | 20 |
 | 05 | [Revenue Systems & GTM](#revenue-systems--gtm) | 20 |
 | 06 | [AI & Automation](#ai--automation) | 20 |
@@ -97,6 +97,7 @@ Open source where possible, free where not, and chosen for a team that has to sh
 - [oxnr/awesome-analytics](https://github.com/oxnr/awesome-analytics) — Analytics frameworks and software for choosing a measurement stack before launch.
 - [Ibexoft/awesome-startup-tools-list](https://github.com/Ibexoft/awesome-startup-tools-list) — The tools a startup ends up buying, grouped by function.
 - [dakshshah96/awesome-startup-credits](https://github.com/dakshshah96/awesome-startup-credits) — Free tiers and startup credits that will discount an early stack. *(dormant)*
+- [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp) — Lets founder agents find investor pitch routes and check startup credit requirements against public sources.
 - [bekatom/awesome-growth-hacking](https://github.com/bekatom/awesome-growth-hacking) — Growth tactics and reading, older framing but the right questions.
 - [mikiarlo3/awesome-growth-hacking-skills](https://github.com/mikiarlo3/awesome-growth-hacking-skills) — Agent skills for running growth experiments.
 - [KrishMunot/awesome-startup](https://github.com/KrishMunot/awesome-startup) — An end-to-end startup list covering validation, launch and early growth.
